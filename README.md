@@ -18,12 +18,6 @@ The default build settings assume the app is being hosted at https://YOUR-SITE-H
 - `basename` in the Router in `src/app.js`
 - The `RewriteRule` in `buildSources/apache/.htaccess` if using Apache
 
-# Usage
-
-Visit [MapartCraft](https://mike2b2t.github.io/mapartcraft). This is a fork of mike2b2t's fork of the original tool with more dithering and postprocessing options and subjective ui changes.
-
-You can find the original MapartCraft tool on [rebane2001.com](https://rebane2001.com/mapartcraft) or use a mirror on [web.archive.org](https://web.archive.org/web/*/https://rebane2001.com/mapartcraft).
-
 # Credits/Thanks
 
 - Minecraft for the block textures
